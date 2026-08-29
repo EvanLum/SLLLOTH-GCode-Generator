@@ -1,0 +1,39 @@
+{
+  "_comments": {
+    "name": "Human-readable name for the container definition.",
+    "description": "Short description of what this plate or rack represents.",
+    "build_plate_dimensions_mm": "The total XY footprint of the container on the machine build plate.",
+    "grid_dimensions": "Number of rows and columns in the container grid.",
+    "spacing_mm": "Distance between adjacent container centers in X/Y directions.",
+    "bezel_mm": "Clearance from the container edge to the first well/tube position.",
+    "container_height_mm": "Total height of the container from the build plate.",
+    "pipette_working_height_mm": "Height above the build plate where the pipette should be positioned to work safely with wells/tubes.",
+    "well_diameter_mm": "Diameter of the well or tube opening.",
+    "well_depth_mm": "Depth of the well or tube.",
+    "top_clearance_mm": "Additional clearance needed above the container when moving or retracting the pipette."
+  },
+  "name": "100mL Beaker",
+  "description": "A PYREX VISTA No. 70000 beaker with a single central pipette working position.",
+  "build_plate_dimensions_mm": {
+    "x": 58.0,
+    "y": 53.0
+  },
+  "grid_dimensions": {
+    "rows": 1,
+    "columns": 1
+  },
+  "spacing_mm": {
+    "x": 58.0,
+    "y": 53.0
+  },
+  "offset_mm": {
+    "x": 29.0,
+    "y": 26.5
+  },
+  "container_height_mm": 70.0,
+  "pipette_working_height_mm": 4.0,
+  "well_diameter_mm": 58.0,
+  "well_depth_mm": 70.0,
+  "top_clearance_mm": 2.0,
+  "swirl_radius_mm": 20.0
+}

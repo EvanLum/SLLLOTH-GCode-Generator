@@ -1,0 +1,40 @@
+{
+  "_comments": {
+    "name": "Human-readable name for the container definition.",
+    "description": "Short description of what this plate or rack represents.",
+    "build_plate_dimensions_mm": "The total XY footprint of the container on the machine build plate.",
+    "grid_dimensions": "Number of rows and columns in the container grid.",
+    "spacing_mm": "Distance between adjacent container centers in X/Y directions.",
+    "offset_mm": "Offset from the origin to the first well/tube position in X and Y.",
+    "container_height_mm": "Total height of the container from the build plate.",
+    "pipette_working_height_mm": "Height above the build plate where the pipette should be positioned to work safely with wells/tubes.",
+    "well_diameter_mm": "Diameter of the well or tube opening.",
+    "well_depth_mm": "Depth of the well or tube.",
+    "top_clearance_mm": "Additional clearance needed above the container when moving or retracting the pipette.",
+    "swirl_radius_mm": "Radius of the pipette swirl pattern around the working position in millimeters."
+  },
+  "name": "",
+  "description": "",
+  "build_plate_dimensions_mm": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "grid_dimensions": {
+    "rows": 0,
+    "columns": 0
+  },
+  "spacing_mm": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "offset_mm": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "container_height_mm": 0.0,
+  "pipette_working_height_mm": 0.0,
+  "well_diameter_mm": 0.0,
+  "well_depth_mm": 0.0,
+  "top_clearance_mm": 0.0,
+  "swirl_radius_mm": 0.0
+}

@@ -1,0 +1,35 @@
+{
+  "_comments": {
+    "name": "Human-readable name for the container definition.",
+    "description": "Short description of what this container represents.",
+    "container_dimensions_mm": "The outer X/Y/Z dimensions of the container in millimeters.",
+    "grid_dimensions": "Number of rows and columns in the tip grid.",
+    "spacing_mm": "The center-to-center spacing between neighboring tips.",
+    "offset_mm": "Offset from the origin to the first tip position in X and Y.",
+    "tip_pickup_height_mm": "Final Z height where the pipette sits when the tip is fully inserted.",
+    "top_clearance_mm": "Extra clearance above the approach zone used to validate safe horizontal travel height.",
+    "tip_insertion_clearance_mm": "Overlap distance between pipette and tip during insertion. Pickup first approaches tip_pickup_height_mm + tip_insertion_clearance_mm + top_clearance_mm at fast speed, then moves slowly to tip_pickup_height_mm."
+  },
+  "name": "Standard Tip Box",
+  "description": "Generic tip box with a grid of disposable pipette tips",
+  "container_dimensions_mm": {
+    "x": 120.0,
+    "y": 80.0,
+    "z": 60.0
+  },
+  "grid_dimensions": {
+    "rows": 8,
+    "columns": 12
+  },
+  "spacing_mm": {
+    "x": 9.0,
+    "y": 9.0
+  },
+  "offset_mm": {
+    "x": 5.0,
+    "y": 5.0
+  },
+  "tip_pickup_height_mm": 20.0,
+  "top_clearance_mm": 2.0,
+  "tip_insertion_clearance_mm": 10.0
+}

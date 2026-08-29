@@ -1,0 +1,38 @@
+{
+  "_comments": {
+    "name": "Human-readable name for the container definition.",
+    "description": "Short description of what this plate or rack represents.",
+    "container_dimensions_mm": "The outer X/Y/Z dimensions of the container in millimeters.",
+    "grid_dimensions": "Number of rows and columns in the container grid.",
+    "spacing_mm": "Distance between adjacent container centers in X/Y directions.",
+    "offset_mm": "Offset from the origin to the first well/tube position in X and Y.",
+    "container_height_mm": "Total height of the container from the build plate.",
+    "pipette_working_height_mm": "Height above the build plate where the pipette should be positioned to work safely with wells/tubes.",
+    "well_diameter_mm": "Diameter of the well or tube opening.",
+    "well_depth_mm": "Depth of the well or tube.",
+    "top_clearance_mm": "Additional clearance needed above the container when moving or retracting the pipette."
+  },
+  "name": "Generic Plate",
+  "description": "A generic plate-like container with a gridded layout for wells or tubes.",
+  "container_dimensions_mm": {
+    "x": 127.76,
+    "y": 85.48,
+    "z": 15.0
+  },
+  "grid_dimensions": {
+    "rows": 8,
+    "columns": 12
+  },
+  "spacing_mm": {
+    "x": 9.0,
+    "y": 9.0
+  },
+  "offset_mm": {
+    "x": 10.0,
+    "y": 10.0
+  },
+  "pipette_working_height_mm": 12.0,
+  "well_diameter_mm": 6.0,
+  "well_depth_mm": 10.0,
+  "top_clearance_mm": 2.0
+}

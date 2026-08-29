@@ -1,0 +1,16 @@
+﻿{
+  "safe_plane_z_mm": 80.0,
+  "fast_feedrate_mm_per_s": 300.0,
+  "slow_feedrate_mm_per_s": 60.0,
+  "pipette_actuator_feedrate_mm_per_s": 5.0,
+  "default_mix_cycles": 3,
+  "pipette_size_ul": 1000.0,
+  "pipette_button_press_mm": 16.0,
+  "pipette_second_stage_extra_mm": 2.0,
+  "tip_ejector_feedrate_mm_per_s": 25.0,
+  "tip_ejector_travel_mm": 5.0,
+  "tip_eject_position_mm": {
+    "x": 0.0,
+    "y": 0.0
+  }
+}
